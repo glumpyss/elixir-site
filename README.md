@@ -21,3 +21,5 @@ secrets**:
 
 ## Custom domain
 Worker → **Settings** → **Domains & Routes** → **Add** → `elixir.dev`.
+
+<!-- trigger rebuild 20261218T052916Z -->
